@@ -1,0 +1,7 @@
+DyXingg Totem FX — iPhone GitHub Actions build
+
+This project targets Minecraft 1.21.11, Fabric, and Java 21.
+Upload the CONTENTS of this folder to the root of a GitHub repository (not the enclosing DyXinggTotemFX folder).
+Then open Actions, select "Build Fabric mod", and run it with "Run workflow".
+When it succeeds, open the run and download the "dyxingg-totem-fx-jar" artifact.
+The compiled mod is in the artifact ZIP under build/libs/.
